@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página do Produto</title>
+    <!-- Link do Arquivo de Estilo  -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Remix icon  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <!-- Swiper Slider CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO PRINCIPAL  -->
+    <div class="hero_header">
+        <nav>
+            <div class="bars">
+                <i class="ri-menu-line"></i>
+            </div>
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+            <ul class="menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Coleção</a></li>
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Outras Páginas</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+            <div class="icons">
+                <i class="ri-search-line"></i>
+                <div class="display-value">
+                    <i class="ri-heart-2-line"></i>
+                    <span>0</span>
+                </div>
+                <div class="display-value">
+                    <i class="ri-shopping-bag-line"></i>
+                    <span>0</span>
+                </div>
+                <i class="ri-menu-add-line"></i>
+            </div>
+            <div class="sec_nav_overlay"></div>
+            <div class="sec_nav">
+                <div class="close_bars">
+                    <i class="ri-close-large-fill"></i>
+                </div>
+                <ul class="sec_menu">
+                    <li><a href="#">Entrar</a></li>
+                    <li><a href="#">Cadastrar</a></li>
+                    <li><a href="#">Lista de Desejos</a></li>
+                    <li><a href="#">Finalizar Compra</a></li>
+                </ul>
+                <h2 class="select_text">Moeda</h2>
+                <div class="selects">
+                    <div class="select_box select_box1">
+                        <div class="box">
+                            <div class="box_det">
+                                <div class="select_img">
+                                    <img src="images/us.svg" alt="">
+                                </div>
+                                <div class="select_name">
+                                    <p>USD</p>
+                                </div>
+                            </div>
+                            <img src="images/icon-arrow-down-2.png" alt="" class="down-arrow">
+                        </div>
+                    </div>
+                </div>
+                <div class="options option1">
+                    <!-- opção 1 -->
+                    <div class="option_box ">
+                        <div class="box_det">
+                            <div class="select_img">
+                                <img src="images/us.svg" alt="">
+                            </div>
+                            <div class="select_name">
+                                <p>USD</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- opção 2 -->
+                    <div class="option_box ">
+                        <div class="box_det">
+                            <div class="select_img">
+                                <img src="images/eu.svg" alt="">
+                            </div>
+                            <div class="select_name">
+                                <p>EUR</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- opção 3 -->
+                    <div class="option_box ">
+                        <div class="box_det">
+                            <div class="select_img">
+                                <img src="images/gb.svg" alt="">
+                            </div>
+                            <div class="select_name">
+                                <p>GBP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="select_text">Idioma</h2>
+                <div class="selects selects2">
+                    <div class="select_box select_box2">
+                        <div class="box">
+                            <div class="box_det">
+                                <div class="select_img">
+                                    <img src="images/gb.svg" alt="">
+                                </div>
+                                <div class="select_name">
+                                    <p>PORTUGUÊS</p>
+                                </div>
+                            </div>
+                            <img src="images/icon-arrow-down-2.png" alt="" class="down-arrow">
+                        </div>
+                    </div>
+                </div>
+                <div class="options option2">
+                    <!-- opção 1 -->
+                    <div class="option_box ">
+                        <div class="box_det">
+                            <div class="select_img">
+                                <img src="images/us.svg" alt="">
+                            </div>
+                            <div class="select_name">
+                                <p>INGLÊS</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- opção 2 -->
+                    <div class="option_box ">
+                        <div class="box_det">
+                            <div class="select_img">
+                                <img src="images/eu.svg" alt="">
+                            </div>
+                            <div class="select_name">
+                                <p>Français</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- opção 3 -->
+                    <div class="option_box ">
+                        <div class="box_det">
+                            <div class="select_img">
+                                <img src="images/gb.svg" alt="">
+                            </div>
+                            <div class="select_name">
+                                <p>Deutsch</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart_collection">
+                <div class="cart_head">
+                    <div class="cart_det">
+                        <i class="ri-shopping-cart-2-line cart"></i>
+                        <span>0</span>
+                        <h2>CARRINHO</h2>
+                    </div>
+                    <div class="ri-close-large-fill close_cart"></div>
+                </div>
+                <div class="cart_content">
+                    <p>Seu carrinho de compras está vazio no momento.</p>
+                    <div class="cart_btns">
+                        <button class="btn2">Acessórios</button>
+                        <button class="btn2">Carregador de Bateria</button>
+                        <button class="btn2">Smartphone</button>
+                        <button class="btn2">Smartwatch</button>
+                        <button class="btn2">Fone de Ouvido</button>
+                        <button class="btn2">Notebooks</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="hero">
+            <div class="hero_content">
+                <h2>Produtos para Cuidados com a Pele</h2>
+                <h1>Solução Altamente Eficaz <br>
+                    Para a Sua Pele</h1>
+                <div class="btns">
+                    <button class="btn1"><a href="#">Assistir Vídeo</a> <i class="ri-play-circle-line"></i></button>
+                    <button class="btn2">Comprar Agora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- CARACTERÍSTICAS  -->
+    <section class="feature">
+        <div class="image">
+            <img src="images/hero-bg-dot.png" alt="" class="dot_bg">
+            <img src="images/hero2.png" alt="">
+            <div class="image_content">
+                <h1>92%</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+                </p>
+            </div>
+        </div>
+        <div class="content">
+            <div class="headings">
+                <h2>Características</h2>
+                <h1>Descubra o Milagre</h1>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                ex ea commodo consequat.</p>
+            <div class="btns">
+                <button class="btn2">Comprar Agora</button>
+                <button class="btn1"><a href="#">Assistir Vídeo</a> <i class="ri-play-circle-line"></i></button>
+            </div>
+        </div>
+    </section>
+    <!-- RESULTADOS  -->
+    <section class="works">
+        <!-- Resultado 1 -->
+        <div class="work_det">
+            <div class="work_data">
+                <h1>92%</h1>
+            </div>
+            <h2>Aumento de Elasticidade</h2>
+        </div>
+        <img src="images/arrow.svg" alt="" class="arrow-line">
+        <!-- Resultado 2 -->
+        <div class="work_det">
+            <div class="work_data">
+                <h1>80%</h1>
+            </div>
+            <h2>Aumento de Hidratação</h2>
+        </div>
+        <img src="images/arrow2.svg" alt="" class="arrow-line2">
+        <!-- Resultado 3 -->
+        <div class="work_det">
+            <div class="work_data">
+                <h1>75%</h1>
+            </div>
+            <h2>Redução de Rugas</h2>
+        </div>
+    </section>
+    <!-- DETALHES DO PRODUTO  -->
+    <section class="product">
+        <div class="head_section">
+            <h2>Benefícios do Produto.</h2>
+            <h1>Proteja e Repare</h1>
+        </div>
+        <div class="product_det_container">
+            <div class="product_det">
+                <!-- Detalhe do produto 1 -->
+                <div class="product_info">
+                    <div class="product_info_text">
+                        <h2>100% óleo de semente</h2>
+                        <h2>de cânhamo puro e natural</h2>
+                    </div>
+                    <div class="product_icon">
+                        <img src="images/icon-1.svg" alt="">
+                    </div>
+                </div>
+                <!-- Detalhe do produto 2 -->
+                <div class="product_info">
+                    <div class="product_info_text">
+                        <h2>Proporciona uma limpeza</h2>
+                        <h2>profunda</h2>
+                    </div>
+                    <div class="product_icon">
+                        <img src="images/icon-2.svg" alt="">
+                    </div>
+                </div>
+                <!-- Detalhe do produto 3 -->
+                <div class="product_info">
+                    <div class="product_info_text">
+                        <h2>A pele é restaurada com</h2>
+                        <h2>luminosidade</h2>
+                    </div>
+                    <div class="product_icon">
+                        <img src="images/icon-3.svg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="product_img">
+                <img src="images/hero3.png" alt="">
+            </div>
+            <div class="product_det product_det2">
+                <!-- Detalhe do produto 4 -->
+                <div class="product_info">
+                    <div class="product_info_text">
+                        <h2>Proteja sua pele</h2>
+                        <h2>do sol</h2>
+                    </div>
+                    <div class="product_icon">
+                        <img src="images/icon-4.svg" alt="">
+                    </div>
+                </div>
+                <!-- Detalhe do produto 5 -->
+                <div class="product_info">
+                    <div class="product_info_text">
+                        <h2>Evite exposição</h2>
+                        <h2>direta ao calor</h2>
+                    </div>
+                    <div class="product_icon">
+                        <img src="images/icon-5.svg" alt="">
+                    </div>
+                </div>
+                <!-- Detalhe do produto 6 -->
+                <div class="product_info">
+                    <div class="product_info_text">
+                        <h2>Mantenha irritantes longe</h2>
+                        <h2>da sua pele</h2>
+                    </div>
+                    <div class="product_icon">
+                        <img src="images/icon-6.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- AVALIAÇÕES  -->
+    <section class="reviews">
+        <div class="head_section">
+            <h2>Avaliações</h2>
+            <h1>Confiado Por Mais de 10.000+ Clientes</h1>
+        </div>
+        <div class="swiper reviewSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <!-- slide 1 -->
+                    <div class="review_box slide_top">
+                        <div class="review_card">
+                            <div class="client_img">
+                                <img src="images/Review-1.png" alt="">
+                            </div>
+                            <div class="review_det">
+                                <div class="stars">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-line"></i>
+                                </div>
+                                <p>“Depois que comecei a aprender design com a Quillow, percebi que evoluí para níveis
+                                    bem avançados. Enquanto estudo na universidade, faço design como uma renda extra e
+                                    tenho certeza que vou seguir com isso profissionalmente.”</p>
+                                <strong>Lindsey Ruiz</strong>
+                                <div class="Verified">
+                                    <i class="ri-checkbox-circle-line"></i>
+                                    <span>Compra Verificada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <!-- slide 2 -->
+                    <div class="review_box slide_bottom">
+                        <div class="review_card">
+                            <div class="client_img">
+                                <img src="images/Review-2.png" alt="">
+                            </div>
+                            <div class="review_det">
+                                <div class="stars">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <p>“Depois que comecei a aprender design com a Quillow, percebi que evoluí para níveis
+                                    bem avançados. Enquanto estudo na universidade, faço design como uma renda extra e
+                                    tenho certeza que vou seguir com isso profissionalmente.”</p>
+                                <strong>Lindsey Ruiz</strong>
+                                <div class="Verified">
+                                    <i class="ri-checkbox-circle-line"></i>
+                                    <span>Compra Verificada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <!-- slide 3 -->
+                    <div class="review_box slide_top">
+                        <div class="review_card">
+                            <div class="client_img">
+                                <img src="images/Review-3.png" alt="">
+                            </div>
+                            <div class="review_det">
+                                <div class="stars">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <p>“Depois que comecei a aprender design com a Quillow, percebi que evoluí para níveis
+                                    bem avançados. Enquanto estudo na universidade, faço design como uma renda extra e
+                                    tenho certeza que vou seguir com isso profissionalmente.”</p>
+                                <strong>Lindsey Ruiz</strong>
+                                <div class="Verified">
+                                    <i class="ri-checkbox-circle-line"></i>
+                                    <span>Compra Verificada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <!-- slide 4 -->
+                    <div class="review_box slide_bottom">
+                        <div class="review_card">
+                            <div class="client_img">
+                                <img src="images/Review-4.png" alt="">
+                            </div>
+                            <div class="review_det">
+                                <div class="stars">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <p>“Depois que comecei a aprender design com a Quillow, percebi que evoluí para níveis
+                                    bem avançados. Enquanto estudo na universidade, faço design como uma renda extra e
+                                    tenho certeza que vou seguir com isso profissionalmente.”</p>
+                                <strong>Lindsey Ruiz</strong>
+                                <div class="Verified">
+                                    <i class="ri-checkbox-circle-line"></i>
+                                    <span>Compra Verificada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <!-- slide 5 -->
+                    <div class="review_box slide_top">
+                        <div class="review_card">
+                            <div class="client_img">
+                                <img src="images/Review-6.png" alt="">
+                            </div>
+                            <div class="review_det">
+                                <div class="stars">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <p>“Depois que comecei a aprender design com a Quillow, percebi que evoluí para níveis
+                                    bem avançados. Enquanto estudo na universidade, faço design como uma renda extra e
+                                    tenho certeza que vou seguir com isso profissionalmente.”</p>
+                                <strong>Lindsey Ruiz</strong>
+                                <div class="Verified">
+                                    <i class="ri-checkbox-circle-line"></i>
+                                    <span>Compra Verificada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- COMO FUNCIONA  -->
+    <section class="Work_details">
+        <div class="content work_content">
+            <div class="headings">
+                <h2>Como Funciona</h2>
+                <h1>4 Passos para uma Pele Jovem</h1>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                ex ea commodo consequat.</p>
+        </div>
+        <div class="image work_img">
+            <img src="images/hero-bg-dot.png" alt="" class="dot_bg dot_bg2">
+            <img src="images/hero4.png" alt="">
+            <div class="image_content work_cont">
+                <h1>Assistir Vídeo</h1>
+                <i class="ri-play-circle-line"></i>
+            </div>
+        </div>
+    </section>
+    <!-- NOSSOS PRODUTOS  -->
+    <section class="our_product">
+        <div class="product_catagory">
+            <img src="images/product-1.jpg" alt="" class="Pimage1">
+            <img src="images/product-2.jpg" alt="" class="Pimage2">
+            <img src="images/product-3.jpg" alt="" class="Pimage3">
+            <img src="images/product-4.jpg" alt="" class="Pimage4">
+            <img src="images/product-5.jpg" alt="" class="Pimage5">
+            <img src="images/product-6.jpg" alt="" class="Pimage6">
+        </div>
+        <div class="main_product">
+            <div class="product_box">
+                <img src="images/product-1.jpg" alt="" id="MainProductImg">
+            </div>
+        </div>
+        <div class="product_content">
+            <h1>Shampoo Capilar com Biotina e Colágeno</h1>
+            <h2 class="price">R$ 99,00</h2>
+            <p>Combine este visual urbano versátil que funciona tão bem na happy hour quanto no quintal de casa. Os
+                botões reais de madrepérola e o crocodilo bordado completam seu charme elegante. Lorem
+                ipsum...</p>
+            <div class="product_quantity">
+                <div class="quantity_box">
+                    <p>Quantidade :</p>
+                    <div class="quantity_btn">
+                        <div class="pn_btn min">-</div>
+                        <span class="show">1</span>
+                        <div class="pn_btn plus">+</div>
+                    </div>
+                </div>
+                <div class="liked_product">
+                    <i class="ri-heart-2-line"></i>
+                    <p>Adicionar à Lista de Desejos</p>
+                </div>
+            </div>
+            <div class="product_btns">
+                <button class="btn2"><i class="ri-shopping-cart-2-line"></i> Adicionar ao carrinho</button>
+                <button class="btn3">Comprar Agora</button>
+            </div>
+            <div class="order_det">
+                <div class="product_order">
+                    <i class="ri-timer-line"></i>
+                    <p>Pedidos são enviados em até 5 a 10 dias úteis.</p>
+                </div>
+                <div class="product_order">
+                    <i class="ri-truck-line"></i>
+                    <p>Boa notícia! Este item tem frete grátis para todo o Brasil</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- PERGUNTAS FREQUENTES  -->
+    <section class="faq_sec">
+        <div class="headings">
+            <h1>Perguntas Frequentes</h1>
+            <button class="btn1">Assistir Vídeo <i class="ri-play-circle-line"></i></button>
+        </div>
+        <div class="faq_container">
+            <div class="faq_img">
+                <img src="images/hero5.jpg" alt="">
+            </div>
+            <div class="faq_question">
+                <!-- Pergunta 1  -->
+                <div class="question_box">
+                    <div class="question">
+                        <h2>Guia do produto</h2>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                    <div class="ans">
+                        <p>In elementum neque arcu, id vehicula nibh rhoncus at. Morbi interdum massa quis mauris
+                            placerat ullamcorper. Integer enim nunc, egestas auctor dapibus vel, aliquam et sem.
+                            Maecenas consectetur pharetra lacus vitae bibendum. Curabitur imperdiet felis vitae orci
+                            vestibulum scelerisque. Aenean nec urna aliquet nisl scelerisque accumsan ac posuere diam.
+                        </p>
+                    </div>
+                </div>
+                <!-- Pergunta 2  -->
+                <div class="question_box">
+                    <div class="question">
+                        <h2>Como configurar um novo dispositivo</h2>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                    <div class="ans">
+                        <p>In elementum neque arcu, id vehicula nibh rhoncus at. Morbi interdum massa quis mauris
+                            placerat ullamcorper. Integer enim nunc, egestas auctor dapibus vel, aliquam et sem.
+                            Maecenas consectetur pharetra lacus vitae bibendum. Curabitur imperdiet felis vitae orci
+                            vestibulum scelerisque. Aenean nec urna aliquet nisl scelerisque accumsan ac posuere diam.
+                        </p>
+                    </div>
+                </div>
+                <!-- Pergunta 3  -->
+                <div class="question_box">
+                    <div class="question">
+                        <h2>Pagamento e Envio</h2>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                    <div class="ans">
+                        <p>In elementum neque arcu, id vehicula nibh rhoncus at. Morbi interdum massa quis mauris
+                            placerat ullamcorper. Integer enim nunc, egestas auctor dapibus vel, aliquam et sem.
+                            Maecenas consectetur pharetra lacus vitae bibendum. Curabitur imperdiet felis vitae orci
+                            vestibulum scelerisque. Aenean nec urna aliquet nisl scelerisque accumsan ac posuere diam.
+                        </p>
+                    </div>
+                </div>
+                <!-- Pergunta 4  -->
+                <div class="question_box">
+                    <div class="question">
+                        <h2>Casos de Garantia</h2>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                    <div class="ans">
+                        <p>In elementum neque arcu, id vehicula nibh rhoncus at. Morbi interdum massa quis mauris
+                            placerat ullamcorper. Integer enim nunc, egestas auctor dapibus vel, aliquam et sem.
+                            Maecenas consectetur pharetra lacus vitae bibendum. Curabitur imperdiet felis vitae orci
+                            vestibulum scelerisque. Aenean nec urna aliquet nisl scelerisque accumsan ac posuere diam.
+                        </p>
+                    </div>
+                </div>
+                <!-- Pergunta 5  -->
+                <div class="question_box">
+                    <div class="question">
+                        <h2>Como armazenar a Flavia?</h2>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                    <div class="ans">
+                        <p>In elementum neque arcu, id vehicula nibh rhoncus at. Morbi interdum massa quis mauris
+                            placerat ullamcorper. Integer enim nunc, egestas auctor dapibus vel, aliquam et sem.
+                            Maecenas consectetur pharetra lacus vitae bibendum. Curabitur imperdiet felis vitae orci
+                            vestibulum scelerisque. Aenean nec urna aliquet nisl scelerisque accumsan ac posuere diam.
+                        </p>
+                    </div>
+                </div>
+                <!-- Pergunta 6  -->
+                <div class="question_box">
+                    <div class="question">
+                        <h2>Como verificar a qualidade da Flavia?</h2>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                    <div class="ans">
+                        <p>In elementum neque arcu, id vehicula nibh rhoncus at. Morbi interdum massa quis mauris
+                            placerat ullamcorper. Integer enim nunc, egestas auctor dapibus vel, aliquam et sem.
+                            Maecenas consectetur pharetra lacus vitae bibendum. Curabitur imperdiet felis vitae orci
+                            vestibulum scelerisque. Aenean nec urna aliquet nisl scelerisque accumsan ac posuere diam.
+                        </p>
+                    </div>
+                </div>
+                <!-- Pergunta 7  -->
+                <div class="question_box">
+                    <div class="question">
+                        <h2>É possível ter alergia à Flavia?</h2>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                    <div class="ans">
+                        <p>In elementum neque arcu, id vehicula nibh rhoncus at. Morbi interdum massa quis mauris
+                            placerat ullamcorper. Integer enim nunc, egestas auctor dapibus vel, aliquam et sem.
+                            Maecenas consectetur pharetra lacus vitae bibendum. Curabitur imperdiet felis vitae orci
+                            vestibulum scelerisque. Aenean nec urna aliquet nisl scelerisque accumsan ac posuere diam.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- RODAPÉ  -->
+    <section class="footer">
+        <p>Direitos Autorais &copy; 2024 <span>web ramires</span> Todos os Direitos Reservados.</p>
+        <div class="pay_method">
+            <img src="images/pay1.svg" alt="">
+            <img src="images/pay2.svg" alt="">
+            <img src="images/pay3.svg" alt="">
+            <img src="images/pay4.svg" alt="">
+            <img src="images/pay5.svg" alt="">
+        </div>
+    </section>
+    
+
+
+
+
+
+
+
+
+    <!-- Swiper Slider JS  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
